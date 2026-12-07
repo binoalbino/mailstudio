@@ -174,7 +174,7 @@ body.in-editor #home{display:none}
 .h-title .sep{color:var(--mut)}
 .h-tools{display:flex;gap:8px;align-items:center}
 .h-tools .btn.on{border-color:var(--acc);color:#9cf0bd}
-.sel{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+select.sel{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
 .grid{display:grid;gap:18px;margin-bottom:26px}
 .grid.folders{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 .grid.emails{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
